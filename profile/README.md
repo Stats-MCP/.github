@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://statsmcp.dev">statsmcp.dev</a> · <a href="https://github.com/Stats-MCP/statsmcp">Source code</a> · <a href="https://www.npmjs.com/org/statsmcp">npm</a></p>
 
-StatsMCP gives Claude, ChatGPT, Cursor, VS Code and other AI assistants read-only access to the databases of national statistics offices and Eurostat, through the [Model Context Protocol](https://modelcontextprotocol.io). The assistant searches more than 44,000 official tables. Every answer cites the official source and links to the table.
+StatsMCP gives Claude, ChatGPT, Cursor, VS Code and other AI assistants read-only access to the databases of 26 national statistics offices and Eurostat, through the [Model Context Protocol](https://modelcontextprotocol.io). The assistant searches more than 88,000 official tables. Every answer cites the official source and links to the table.
 
 ## Connect
 
@@ -29,12 +29,25 @@ claude mcp add --transport http statsmcp https://statsmcp.dev/mcp
 | `fi` | Statistics Finland |
 | `se` | Statistics Sweden |
 | `dk` | Statistics Denmark |
-| `nl` | Statistics Netherlands |
+| `nl` | Statistics Netherlands (CBS) |
 | `is` | Statistics Iceland |
 | `hr` | Croatian Bureau of Statistics |
 | `ie` | Central Statistics Office (Ireland) |
 | `ca` | Statistics Canada |
 | `au` | Australian Bureau of Statistics |
+| `ax` | Statistics and Research Åland (ÅSUB) |
+| `mk` | State Statistical Office of North Macedonia |
+| `xk` | Kosovo Agency of Statistics |
+| `md` | National Bureau of Statistics of Moldova |
+| `lu` | STATEC (Luxembourg) |
+| `es` | National Statistics Institute of Spain (INE) |
+| `pt` | Statistics Portugal (INE) |
+| `fr` | INSEE (France) |
+| `gb` | Office for National Statistics (United Kingdom) |
+| `be` | Statbel (Belgium) |
+| `cz` | Czech Statistical Office |
+| `br` | IBGE (Brazil) |
+| `lt` | State Data Agency (Lithuania) |
 | `eu` | Eurostat |
 
 For Claude, ChatGPT, Cursor and VS Code, the steps are on [statsmcp.dev](https://statsmcp.dev). To run a server on your computer, use `npx -y @statsmcp/<office>`; the [README](https://github.com/Stats-MCP/statsmcp#databases) lists the packages.
