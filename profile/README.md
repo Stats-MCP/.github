@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://statsmcp.dev">statsmcp.dev</a> · <a href="https://github.com/Stats-MCP/statsmcp">Source code</a> · <a href="https://www.npmjs.com/org/statsmcp">npm</a></p>
 
-StatsMCP gives Claude, ChatGPT, Cursor, VS Code and other AI assistants read-only access to the databases of 26 national statistics offices and Eurostat, through the [Model Context Protocol](https://modelcontextprotocol.io). The assistant searches more than 88,000 official tables. Every answer cites the official source and links to the table.
+StatsMCP gives Claude, ChatGPT, Cursor, VS Code and other AI assistants read-only access to the databases of 27 national statistics offices and Eurostat, through the [Model Context Protocol](https://modelcontextprotocol.io). The assistant searches more than 90,000 official tables. Every answer cites the official source and links to the table.
 
 ## Connect
 
@@ -48,6 +48,7 @@ claude mcp add --transport http statsmcp https://statsmcp.dev/mcp
 | `cz` | Czech Statistical Office |
 | `br` | IBGE (Brazil) |
 | `lt` | State Data Agency (Lithuania) |
+| `pl` | Statistics Poland |
 | `eu` | Eurostat |
 
 For Claude, ChatGPT, Cursor and VS Code, the steps are on [statsmcp.dev](https://statsmcp.dev). To run a server on your computer, use `npx -y @statsmcp/<office>`; the [README](https://github.com/Stats-MCP/statsmcp#databases) lists the packages.
